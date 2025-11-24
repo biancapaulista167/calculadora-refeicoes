@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Refeições</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Calculadora de Refeições</h1>
+
+<section>
+    <p>Escolha um alimento e quantidade.</p>
+
+    <select id="alimento">
+        <option value="">Selecione...</option>
+        <option value="pizza">Pizza - R$40</option>
+        <option value="suco">Suco - R$8</option>
+        <option value="salada">Sushi - R$12</option>
+        <option value="hamburguer">Hambúrguer - R$30</option>
+        <option value="batata">Batata Frita - R$15</option>
+    </select>
+
+    <input id="quantidade" type="number" min="1" max="9" placeholder="Qtd">
+
+    <button id="add">Adicionar</button>
+
+    <div class="erro"></div>
+</section>
+
+<ul id="lista"></ul>
+
+<h2 id="total">Total: R$0</h2>
+
+<footer>
+    Bianca - 24/11/25
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
